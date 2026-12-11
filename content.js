@@ -17,120 +17,9 @@ const attendanceClickLifetimeMs = 120000;
 const surveyStartedStorageKey = "addons_semestabangkom_survey_started";
 const surveyStartedLifetimeMs = 600000;
 const agreementRadioSelector = 'input[type="radio"][name^="jawaban["]';
-const evaluationQuestionSets = [
-  [
-    {
-      question:
-        "Smart Thinking dalam perumusan kebijakan publik terutama berperan dalam",
-      answer: "Mendefinisikan masalah publik secara tepat dan berbasis data"
-    },
-    {
-      question:
-        "Salah satu tantangan utama dalam perumusan kebijakan di Indonesia adalah",
-      answer:
-        "Minimnya penggunaan data dan bukti ilmiah dalam perumusan kebijakan"
-    },
-    {
-      question:
-        "Data dimanfaatkan dalam kebijakan daerah berbasis data untuk hal berikut, kecuali",
-      answer: "Menentukan pilihan politik kepala daerah saat pemilu"
-    },
-    {
-      question: "Apa definisi wisdom (kebijaksanaan) menurut Sahrani & Dharma",
-      answer:
-        "Kecerdasan menggunakan pikiran berdasarkan pengalaman, pengetahuan, serta integrasi pikiran, perasaan, dan perilaku"
-    },
-    {
-      question:
-        "Berdasarkan paparan, contoh Smart Policy dalam penanganan stunting dilakukan dengan",
-      answer: "Menggunakan pendekatan konvergensi lintas sektor"
-    }
-  ],
-  [
-    {
-      question: "Apa saja pondasi moral untuk menjaga marwah ASN",
-      answer: "Semua Benar"
-    },
-    {
-      question:
-        "Manakah pilihan berikut yang merupakan jawaban SALAH terkait salah satu SUPER AGILITY yg perlu dimiliki seorang ASN",
-      answer:
-        "Kemampuan ASN untuk tetap mempertahankan cara kerja lama agar stabilitas organisasi terjaga"
-    },
-    {
-      question:
-        "Tugas utama Aparatur Sipil Negara (ASN) sebagaimana diamanatkan dalam peraturan perundang-undangan adalah",
-      answer:
-        "Memberikan pelayanan publik secara profesional dan berintegritas"
-    },
-    {
-      question: "Apa langkah utama dalam menata arah pengembangan kompetensi",
-      answer: "Semua Benar"
-    },
-    {
-      question:
-        "Salah satu permasalahan utama dalam pengembangan kompetensi pegawai di instansi pemerintah adalah",
-      answer: "Batas waktu yang tidak realistis"
-    }
-  ],
-  [
-    {
-      question:
-        "Apa yang dimaksud dengan digital impact dalam konteks pengembangan talenta digital ASN",
-      answer:
-        "Dampak nyata pemanfaatan teknologi digital terhadap peningkatan kinerja dan pelayanan publik"
-    },
-    {
-      question:
-        "Talenta digital ASN berperan penting dalam meningkatkan daya saing global Indonesia melalui",
-      answer:
-        "Penerapan inovasi digital yang meningkatkan efisiensi, transparansi, dan kualitas layanan publik"
-    },
-    {
-      question:
-        "Kompetensi utama yang harus dimiliki oleh talenta digital ASN agar mampu beradaptasi di era global adalah",
-      answer: "Literasi data, literasi teknologi, dan literasi manusia"
-    },
-    {
-      question:
-        "Berikut ini merupakan contoh nyata transformasi digital skill menjadi digital impact di lingkungan pemerintahan, yaitu",
-      answer:
-        "Menerapkan sistem layanan digital yang mempermudah dan mempercepat pelayanan kepada masyarakat"
-    },
-    {
-      question:
-        "Mengapa pengembangan talenta digital ASN harus dilakukan secara berkelanjutan",
-      answer: "Karena tuntutan global dan kebutuhan masyarakat terus berubah"
-    }
-  ],
-  [
-    {
-      question:
-        "Personal branding ASN tidak dimaknai sebagai pencitraan individu semata. Makna yang paling tepat dari personal branding ASN adalah",
-      answer:
-        "Representasi nilai, karakter, dan tanggung jawab ASN dalam menjalankan tugas"
-    },
-    {
-      question:
-        "Seorang ASN menyampaikan kebijakan publik dengan bahasa yang jelas, santun, dan empatik meskipun menghadapi kritik masyarakat. Tindakan tersebut paling tepat mencerminkan",
-      answer: "Komunikasi humanis berorientasi pelayanan"
-    },
-    {
-      question:
-        "Seorang ASN aktif di media sosial pribadi. Untuk menjaga personal branding yang profesional dan etis, sikap yang paling tepat adalah",
-      answer: "Menjaga konten agar selaras dengan nilai ASN dan etika publik"
-    },
-    {
-      question:
-        "Komunikasi publik yang tidak beretika berpotensi menimbulkan dampak berikut, kecuali",
-      answer: "Meningkatnya legitimasi institusi"
-    },
-    {
-      question: "Personal branding ASN yang kuat akan terlihat paling nyata melalui",
-      answer: "Interaksi sehari-hari ASN dengan masyarakat"
-    }
-  ]
-];
+let evaluationQuestionSets = [];
+let evaluationQuestionSetsLoaded = false;
+let evaluationProcessingScheduled = false;
 const processedRadioGroups = new Set();
 let dataButtonClicked = false;
 let confirmationButtonClicked = false;
@@ -504,11 +393,26 @@ function findEvaluationAnswer(questionText, answerText) {
 }
 
 function selectEvaluationAnswersAndSave() {
-  if (!isSemestaBangkom || !surveyStarted || evaluationSaveClicked) {
+  if (
+    !isSemestaBangkom ||
+    !evaluationQuestionSetsLoaded ||
+    !surveyStarted ||
+    evaluationSaveClicked
+  ) {
     return;
   }
 
-  const matchingAnswerSets = evaluationQuestionSets
+  const pageText = normalizeText(document.body.textContent);
+  const pageQuestionSets = evaluationQuestionSets.filter((questionSet) =>
+    questionSet.every(({ question }) =>
+      pageText.includes(normalizeText(question))
+    )
+  );
+  if (pageQuestionSets.length === 0) {
+    return;
+  }
+
+  const matchingAnswerSets = pageQuestionSets
     .map((questionSet) =>
       questionSet.map(({ question, answer }) =>
         findEvaluationAnswer(question, answer)
@@ -552,6 +456,85 @@ function selectEvaluationAnswersAndSave() {
   saveButtons[0].click();
 }
 
+function scheduleEvaluationAnswersAndSave() {
+  if (
+    evaluationProcessingScheduled ||
+    !isSemestaBangkom ||
+    !evaluationQuestionSetsLoaded ||
+    !surveyStarted ||
+    evaluationSaveClicked
+  ) {
+    return;
+  }
+
+  evaluationProcessingScheduled = true;
+  requestAnimationFrame(() => {
+    evaluationProcessingScheduled = false;
+    selectEvaluationAnswersAndSave();
+  });
+}
+
+function loadEvaluationQuestionSets() {
+  if (!isSemestaBangkom) {
+    return;
+  }
+
+  chrome.runtime.sendMessage(
+    { type: "LOAD_EVALUATION_QUESTION_SETS" },
+    (response) => {
+      if (chrome.runtime.lastError) {
+        console.error(
+          "Tidak dapat memuat data soal evaluasi:",
+          chrome.runtime.lastError.message
+        );
+        return;
+      }
+
+      if (!response || response.error || !Array.isArray(response.questionSets)) {
+        console.error(
+          "Data soal evaluasi tidak tersedia:",
+          response && response.error ? response.error : "respons tidak valid"
+        );
+        return;
+      }
+
+      evaluationQuestionSets = response.questionSets;
+      evaluationQuestionSetsLoaded = true;
+      selectEvaluationAnswersAndSave();
+
+      if (response.source === "local") {
+        chrome.runtime.sendMessage(
+          { type: "REFRESH_EVALUATION_QUESTION_SETS" },
+          (updatedResponse) => {
+            if (chrome.runtime.lastError) {
+              console.warn(
+                "Data lokal digunakan; GitHub tidak dapat diperiksa:",
+                chrome.runtime.lastError.message
+              );
+              return;
+            }
+
+            if (
+              !updatedResponse ||
+              updatedResponse.error ||
+              !Array.isArray(updatedResponse.questionSets)
+            ) {
+              console.warn(
+                "Data lokal tetap digunakan; soal GitHub tidak berhasil dimuat.",
+                updatedResponse && updatedResponse.error
+              );
+              return;
+            }
+
+            evaluationQuestionSets = updatedResponse.questionSets;
+            scheduleEvaluationAnswersAndSave();
+          }
+        );
+      }
+    }
+  );
+}
+
 function loadAddonSettings() {
   chrome.storage.sync.get(
     {
@@ -590,6 +573,7 @@ function loadAddonSettings() {
 
 processNode(document);
 loadAddonSettings();
+loadEvaluationQuestionSets();
 selectAgreementRadios();
 clickUniqueDataButton();
 clickConfirmationButton();
@@ -634,7 +618,7 @@ const observer = new MutationObserver((mutations) => {
     saveQuizButtonClicked
   );
   clickEvaluationButton();
-  selectEvaluationAnswersAndSave();
+  scheduleEvaluationAnswersAndSave();
 });
 
 observer.observe(document.documentElement, {

@@ -4,6 +4,10 @@
   "version": "1.0.0",
   "description": "Addon otomasi alur webinar dan evaluasi semestabangkom.id.",
   "permissions": ["storage"],
+  "host_permissions": ["https://raw.githubusercontent.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
     "default_title": "SemestaBangkom.id Assistant by dim4s||mo²",
     "default_popup": "popup.html"

@@ -1,0 +1,3 @@
+*.pem
+debug.log
+.playwright-mcp/
