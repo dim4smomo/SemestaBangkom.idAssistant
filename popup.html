@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SemestaBangkom.id Assistant by dim4s||mo²</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>SemestaBangkom.id Assistant by dim4s||mo²</h1>
+      <label class="setting">
+        <input id="enable-data-button" type="checkbox" disabled>
+        <span>
+          <strong>Klik Daftar Webinar otomatis</strong>
+          <small>Klik tombol Daftar Webinar jika hanya ada satu tombol yang cocok.</small>
+        </span>
+      </label>
+      <label class="setting">
+        <input id="enable-attendance-button" type="checkbox" disabled>
+        <span>
+          <strong>Klik Absen Webinar otomatis</strong>
+          <small>Klik tombol Absen Webinar dan konfirmasinya jika hanya ada satu yang cocok.</small>
+        </span>
+      </label>
+      <label class="setting">
+        <input id="enable-survey-button" type="checkbox" disabled>
+        <span>
+          <strong>Klik Isi Monev otomatis</strong>
+          <small>Klik tombol Isi Monev jika hanya ada satu tombol yang cocok.</small>
+        </span>
+      </label>
+      <label class="setting">
+        <input id="enable-evaluation-button" type="checkbox" disabled>
+        <span>
+          <strong>Klik Isi Evaluasi otomatis</strong>
+          <small>Klik setelah Monev hanya jika tombol tidak berstatus disabled.</small>
+        </span>
+      </label>
+      <p id="status" role="status" aria-live="polite"></p>
+      <footer>Dibuat oleh <strong>dim4s||mo²</strong></footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

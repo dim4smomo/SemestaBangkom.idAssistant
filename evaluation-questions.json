@@ -1,0 +1,860 @@
+[
+  [
+    {
+      "question": "Smart Thinking dalam perumusan kebijakan publik terutama berperan dalam",
+      "answer": "Mendefinisikan masalah publik secara tepat dan berbasis data"
+    },
+    {
+      "question": "Salah satu tantangan utama dalam perumusan kebijakan di Indonesia adalah",
+      "answer": "Minimnya penggunaan data dan bukti ilmiah dalam perumusan kebijakan"
+    },
+    {
+      "question": "Data dimanfaatkan dalam kebijakan daerah berbasis data untuk hal berikut, kecuali",
+      "answer": "Menentukan pilihan politik kepala daerah saat pemilu"
+    },
+    {
+      "question": "Apa definisi wisdom (kebijaksanaan) menurut Sahrani & Dharma",
+      "answer": "Kecerdasan menggunakan pikiran berdasarkan pengalaman, pengetahuan, serta integrasi pikiran, perasaan, dan perilaku"
+    },
+    {
+      "question": "Berdasarkan paparan, contoh Smart Policy dalam penanganan stunting dilakukan dengan",
+      "answer": "Menggunakan pendekatan konvergensi lintas sektor"
+    }
+  ],
+  [
+    {
+      "question": "Apa saja pondasi moral untuk menjaga marwah ASN",
+      "answer": "Semua Benar"
+    },
+    {
+      "question": "Manakah pilihan berikut yang merupakan jawaban SALAH terkait salah satu SUPER AGILITY yg perlu dimiliki seorang ASN",
+      "answer": "Kemampuan ASN untuk tetap mempertahankan cara kerja lama agar stabilitas organisasi terjaga"
+    },
+    {
+      "question": "Tugas utama Aparatur Sipil Negara (ASN) sebagaimana diamanatkan dalam peraturan perundang-undangan adalah",
+      "answer": "Memberikan pelayanan publik secara profesional dan berintegritas"
+    },
+    {
+      "question": "Apa langkah utama dalam menata arah pengembangan kompetensi",
+      "answer": "Semua Benar"
+    },
+    {
+      "question": "Salah satu permasalahan utama dalam pengembangan kompetensi pegawai di instansi pemerintah adalah",
+      "answer": "Batas waktu yang tidak realistis"
+    }
+  ],
+  [
+    {
+      "question": "Apa yang dimaksud dengan digital impact dalam konteks pengembangan talenta digital ASN",
+      "answer": "Dampak nyata pemanfaatan teknologi digital terhadap peningkatan kinerja dan pelayanan publik"
+    },
+    {
+      "question": "Talenta digital ASN berperan penting dalam meningkatkan daya saing global Indonesia melalui",
+      "answer": "Penerapan inovasi digital yang meningkatkan efisiensi, transparansi, dan kualitas layanan publik"
+    },
+    {
+      "question": "Kompetensi utama yang harus dimiliki oleh talenta digital ASN agar mampu beradaptasi di era global adalah",
+      "answer": "Literasi data, literasi teknologi, dan literasi manusia"
+    },
+    {
+      "question": "Berikut ini merupakan contoh nyata transformasi digital skill menjadi digital impact di lingkungan pemerintahan, yaitu",
+      "answer": "Menerapkan sistem layanan digital yang mempermudah dan mempercepat pelayanan kepada masyarakat"
+    },
+    {
+      "question": "Mengapa pengembangan talenta digital ASN harus dilakukan secara berkelanjutan",
+      "answer": "Karena tuntutan global dan kebutuhan masyarakat terus berubah"
+    }
+  ],
+  [
+    {
+      "question": "Personal branding ASN tidak dimaknai sebagai pencitraan individu semata. Makna yang paling tepat dari personal branding ASN adalah",
+      "answer": "Representasi nilai, karakter, dan tanggung jawab ASN dalam menjalankan tugas"
+    },
+    {
+      "question": "Seorang ASN menyampaikan kebijakan publik dengan bahasa yang jelas, santun, dan empatik meskipun menghadapi kritik masyarakat. Tindakan tersebut paling tepat mencerminkan",
+      "answer": "Komunikasi humanis berorientasi pelayanan"
+    },
+    {
+      "question": "Seorang ASN aktif di media sosial pribadi. Untuk menjaga personal branding yang profesional dan etis, sikap yang paling tepat adalah",
+      "answer": "Menjaga konten agar selaras dengan nilai ASN dan etika publik"
+    },
+    {
+      "question": "Komunikasi publik yang tidak beretika berpotensi menimbulkan dampak berikut, kecuali",
+      "answer": "Meningkatnya legitimasi institusi"
+    },
+    {
+      "question": "Personal branding ASN yang kuat akan terlihat paling nyata melalui",
+      "answer": "Interaksi sehari-hari ASN dengan masyarakat"
+    }
+  ],
+  [
+    {
+      "question": "Dalam kerangka reformasi birokrasi, peran ASN saat ini tidak lagi terbatas sebagai pelaksana administrasi, melainkan sebagai",
+      "answer": "Penggerak utama pembangunan dan pelayanan publik berkualitas"
+    },
+    {
+      "question": "Data kompetensi ASN memiliki peran strategis dalam Manajemen Talenta karena digunakan sebagai dasar untuk",
+      "answer": "Pengembangan karier, pengisian jabatan, dan perencanaan suksesi"
+    },
+    {
+      "question": "Sertifikasi kompetensi ASN dipandang penting karena berfungsi sebagai",
+      "answer": "Bukti formal penguasaan kompetensi sesuai standar yang ditetapkan"
+    },
+    {
+      "question": "Salah satu risiko utama apabila Manajemen Talenta ASN tidak didukung oleh data kompetensi yang akurat dan terverifikasi adalah",
+      "answer": "Ketidaktepatan penempatan jabatan dan menurunnya objektivitas sistem merit"
+    },
+    {
+      "question": "Dalam konteks webinar ini, sertifikasi kompetensi juga berperan sebagai sarana personal branding ASN karena",
+      "answer": "Membuktikan kapasitas, keahlian, dan profesionalisme secara terukur"
+    }
+  ],
+  [
+    {
+      "question": "Berdasarkan Pergub No. 71 Tahun 2023, manakah yang merupakan salah satu dari peran dan fungsi utama Bakorwil di Jawa Timur?",
+      "answer": "Mengkoordinasikan, mensinkronisasikan, dan memfasilitasi pembangunan di wilayah kerjanya"
+    },
+    {
+      "question": "Dalam visi VESTAWIL.ID, disebutkan adanya sirkulasi \"Triple E\" secara berkelanjutan. Apakah kepanjangan dari Triple E tersebut?",
+      "answer": "Ekosistem, Edukasi, dan Ekonomi"
+    },
+    {
+      "question": "VESTAWIL.ID memiliki 5 (lima) Core Value atau nilai inti dalam menjalankan programnya. Berikut ini yang BUKAN merupakan Core Value dari VESTAWIL.ID adalah",
+      "answer": "Kompetisi"
+    },
+    {
+      "question": "Bakorwil III Malang turut memfasilitasi penyelesaian konflik pengelolaan destinasi wisata yang melibatkan antara Pemerintah Kabupaten Lumajang dan Kabupaten Malang. Destinasi wisata apakah yang dimaksud?",
+      "answer": "Air Terjun Tumpak Sewu"
+    },
+    {
+      "question": "Dalam upaya pengembangan Green Economy melalui UMKM pada tahun 2025 hingga 2026, Bakorwil III Malang aktif memfasilitasi pendampingan sertifikasi kepada 100 UMKM. Jenis sertifikasi apakah yang diberikan?",
+      "answer": "Sertifikasi Halal"
+    }
+  ],
+  [
+    {
+      "question": "Suatu daerah memiliki potensi pertanian melimpah, namun nilai jualnya rendah karena dijual dalam bentuk mentah. Berdasarkan konsep sinergi kearifan lokal dan potensi daerah, langkah paling tepat yang mencerminkan peran lintas sektor adalah",
+      "answer": "Mengembangkan industri pengolahan berbasis lokal melalui kolaborasi pemerintah, akademisi, dan pelaku usaha"
+    },
+    {
+      "question": "Dalam konteks perencanaan pembangunan wilayah, kearifan lokal seharusnya diposisikan sebagai",
+      "answer": "Modal sosial yang dapat diintegrasikan dalam kebijakan untuk meningkatkan kesejahteraan"
+    },
+    {
+      "question": "Peran perguruan tinggi dalam mendukung pembangunan berbasis potensi daerah akan paling optimal apabila",
+      "answer": "Mengembangkan riset terapan dan kolaborasi dengan pemerintah serta dunia usaha"
+    },
+    {
+      "question": "Seorang praktisi industri berhasil mengembangkan produk lokal menjadi komoditas bernilai tinggi melalui pengolahan dan pemasaran digital. Konsep yang paling tepat menggambarkan upaya tersebut adalah",
+      "answer": "Hilirisasi potensi daerah"
+    },
+    {
+      "question": "Sinergi antara pemerintah, perguruan tinggi, dan praktisi dalam pembangunan wilayah bertujuan utama untuk",
+      "answer": "Mengintegrasikan potensi lokal menjadi kekuatan ekonomi yang berkelanjutan"
+    }
+  ],
+  [
+    {
+      "question": "Kabupaten/Kota apa saja yang berada di pantai selatan Jawa Timur?",
+      "answer": "Banyuwangi, Jember, Lumajang, Malang, Blitar, Tulungagung, Trenggalek, dan Pacitan"
+    },
+    {
+      "question": "Pantai Selatan Jawa Timur dikaruniai sumber daya laut yang melimpah, berapa perkiraan panjang garis pantai tersebut?",
+      "answer": "± 1.005 kilometer"
+    },
+    {
+      "question": "Koridor selatan Jawa Timur memiliki potensi besar untuk menjadi episentrum pertumbuhan melalui apa?",
+      "answer": "Integrasi, konektivitas, dan inovasi"
+    },
+    {
+      "question": "Apa saja 4 sektor unggulan Pantai Selatan Jawa Timur?",
+      "answer": "Agrikultur dan Perikanan, Wisata, Manufaktur, serta Ekonomi Digital"
+    },
+    {
+      "question": "Berdasarkan PDRB Agregat (2024), berapa kontribusi Pantai Selatan terhadap pertumbuhan ekonomi Jawa Timur?",
+      "answer": "± Rp425 triliun"
+    }
+  ],
+  [
+    {
+      "question": "Apa tantangan besar yang masih dihadapi dalam transformasi digital pelayanan publik di Indonesia?",
+      "answer": "Ketimpangan antar pilar digital (infrastruktur, literasi, pemberdayaan) yang belum seimbang"
+    },
+    {
+      "question": "Salah satu tren global dalam pelayanan publik menurut OECD (2024) adalah \"Personalised & Proactive Services\". Apa makna utamanya?",
+      "answer": "Layanan disesuaikan dengan kebutuhan spesifik masyarakat dan bersifat antisipatif"
+    },
+    {
+      "question": "Salah satu risiko utama ketika pelayanan publik sepenuhnya bergantung pada teknologi adalah",
+      "answer": "Kerentanan terhadap gangguan sistem dan keamanan data"
+    },
+    {
+      "question": "Dalam pelayanan publik digital, empati manusia tetap diperlukan terutama untuk",
+      "answer": "Menangani kasus-kasus yang bersifat kompleks dan membutuhkan penilaian moral"
+    },
+    {
+      "question": "Peran ASN dalam ekosistem pelayanan publik digital yang ideal adalah",
+      "answer": "Menjadi fasilitator, inovator, dan pengambil keputusan berbasis data"
+    }
+  ],
+  [
+    {
+      "question": "Mengapa peran perempuan dianggap penting dalam pembangunan nasional?",
+      "answer": "Karena perempuan merupakan sekitar 50% potensi bangsa yang belum optimal dimanfaatkan"
+    },
+    {
+      "question": "Apa masalah utama yang dihadapi dalam pemanfaatan potensi perempuan menurut materi?",
+      "answer": "Talenta perempuan belum dimaksimalkan dan sistem belum inklusif"
+    },
+    {
+      "question": "Berikut ini yang termasuk dalam 4 pilar transformasi perempuan adalah",
+      "answer": "Berdaya, Profesional, Inovatif, Berdampak"
+    },
+    {
+      "question": "Apa tujuan utama dari penerapan pilar \"Profesional\" dalam transformasi perempuan?",
+      "answer": "Membentuk birokrasi yang kredibel melalui sistem merit, integritas, dan kompetensi"
+    },
+    {
+      "question": "Apa yang dimaksud dengan model integratif dalam pemberdayaan perempuan?",
+      "answer": "Rangkaian berkelanjutan dari pemberdayaan hingga dampak sebagai satu ekosistem"
+    }
+  ],
+  [
+    {
+      "question": "Menurut materi, ketahanan ekonomi keluarga terutama berkaitan dengan",
+      "answer": "Kemandirian dan stabilitas pendapatan keluarga"
+    },
+    {
+      "question": "Mengapa optimalisasi potensi lokal dipandang sebagai salah satu strategi pemberdayaan ekonomi keluarga?",
+      "answer": "Karena potensi lokal dapat menjadi modal ekonomi yang dikelola dan diberi nilai tambah oleh keluarga"
+    },
+    {
+      "question": "Menurut materi, salah satu nilai kearifan lokal yang dapat menjadi modal sosial dalam membangun SDM berkualitas dan berdaya saing adalah",
+      "answer": "Gotong royong dan musyawarah"
+    },
+    {
+      "question": "Dalam materi, pemanfaatan budaya lokal dapat berkontribusi terhadap pembangunan masyarakat karena",
+      "answer": "Budaya dapat menjadi instrumen perubahan sosial dan meningkatkan kesejahteraan masyarakat"
+    },
+    {
+      "question": "Salah satu contoh pemanfaatan potensi lokal untuk mengatasi persoalan stunting yang disampaikan dalam materi adalah",
+      "answer": "Memanfaatkan daun katuk dan kelor sebagai sumber nutrisi sekaligus potensi ekonomi keluarga"
+    }
+  ],
+  [
+    {
+      "question": "Apa fokus utama dari paparan yang disampaikan oleh Menteri Pemberdayaan Perempuan dan Perlindungan Anak (Dra. Hj. Arifatul Choiri Fauzi, M.Si.) sebagai Keynote Speaker?",
+      "answer": "Mewujudkan anak terlindungi menuju Indonesia Emas 2045 melalui sinergi nasional dan peran strategis ASN"
+    },
+    {
+      "question": "Berdasarkan materi yang disampaikan oleh Kepala DP3AK Provinsi Jawa Timur (Dra. Sufi Agustini, M.Si.), apa yang menjadi penekanan dalam membangun \"Jawa Timur Ramah Anak\"?",
+      "answer": "Praktik baik penyelenggaraan perlindungan anak di daerah dan penguatan peran ASN"
+    },
+    {
+      "question": "Materi mengenai \"Pengasuhan Positif di Era Digital\" yang disampaikan oleh Dr. Nur Ainy Fardana Nawangsari, M.Si., Psikolog, bertujuan agar ASN dapat berperan dalam",
+      "answer": "Membangun generasi tangguh melalui pola pengasuhan yang positif"
+    },
+    {
+      "question": "Sebagai pelaksana kebijakan dan pelayan publik, ASN diharapkan dapat mengintegrasikan perspektif perlindungan anak dalam tugasnya agar",
+      "answer": "Menciptakan lingkungan yang aman, ramah, dan mendukung tumbuh kembang anak secara optimal"
+    },
+    {
+      "question": "Apa tujuan utama dari keseluruhan materi yang disampaikan oleh para narasumber dalam kegiatan webinar ini bagi para ASN?",
+      "answer": "Meningkatkan wawasan mengenai kebijakan nasional perlindungan anak dan menginspirasi penerapan pengasuhan positif"
+    }
+  ],
+  [
+    {
+      "question": "Makna \"hijrah\" bagi ASN dalam konteks tema webinar adalah",
+      "answer": "Transformasi sikap, etika, dan kinerja ASN menuju birokrasi yang amanah"
+    },
+    {
+      "question": "Dalam mewujudkan tata kelola pemerintahan yang amanah, etika ASN memiliki peran penting karena",
+      "answer": "Mendorong ASN bekerja sesuai aturan, bertanggung jawab, dan berorientasi pada kepentingan publik"
+    },
+    {
+      "question": "Nilai Muharram yang paling relevan dalam membangun moral ASN menuju birokrasi yang amanah adalah",
+      "answer": "Introspeksi, kejujuran, tanggung jawab, dan perbaikan diri"
+    },
+    {
+      "question": "Penerapan toleransi beragama dalam kehidupan birokrasi ditunjukkan melalui sikap",
+      "answer": "Menghormati perbedaan keyakinan dan bekerja sama secara profesional untuk mencapai tujuan organisasi"
+    },
+    {
+      "question": "Keterkaitan antara etika ASN, peningkatan kinerja, dan birokrasi amanah adalah",
+      "answer": "Etika yang baik mendorong peningkatan kinerja sehingga memperkuat terwujudnya birokrasi yang amanah"
+    }
+  ],
+  [
+    {
+      "question": "Dalam memimpin perubahan di tengah ketidakpastian global, pemimpin dituntut untuk mendorong inovasi digital dan efisiensi. Namun, inovasi sering kali membawa risiko baru (seperti ancaman siber atau kegagalan sistem). Bagaimana sikap pemimpin perubahan yang bijak dalam menghadapi paradoks ini?",
+      "answer": "Mengambil risiko yang terukur (calculated risk) dengan tetap membangun sistem mitigasi dan manajemen risiko yang kuat"
+    },
+    {
+      "question": "Dunia global saat ini dicirikan oleh kondisi VUCA (Volatile, Uncertain, Complex, Ambiguous). Manakah kombinasi kemampuan yang harus dimiliki pemimpin masa depan untuk mengubah tantangan VUCA menjadi peluang perubahan yang berdampak?",
+      "answer": "Vision (Visi yang jelas), Understanding (Pemahaman mendalam), Clarity (Kejelasan arah), dan Agility (Kelincahan bertindak)"
+    },
+    {
+      "question": "Di era globalisasi yang saling terhubung, seorang pemimpin masa depan sering kali menghadapi tantangan wicked problems—masalah kompleks yang tidak memiliki solusi tunggal dan bersifat interdependen. Manakah langkah paling tepat yang harus diambil oleh seorang pemimpin perubahan untuk menghadapi situasi tersebut?",
+      "answer": "Menggunakan pendekatan berpikir sistem (systems thinking) dan membangun kolaborasi lintas sektor untuk mengurai kompleksitas"
+    },
+    {
+      "question": "Salah satu tantangan terbesar pemimpin sebagai change agent (agen perubahan) di era globalisasi adalah adanya resistensi internal dari pegawai yang merasa nyaman dengan pola kerja lama. Strategi kepemimpinan adaptif yang paling efektif untuk mengatasi hal ini adalah",
+      "answer": "Mengomunikasikan urgensi perubahan (sense of urgency) secara transparan dan melibatkan pegawai dalam proses transisi"
+    },
+    {
+      "question": "Globalisasi menuntut birokrasi dan organisasi untuk mampu berinteraksi dengan standar internasional dan keberagaman kultur. Kemampuan seorang pemimpin untuk memahami, menghormati, dan bekerja secara efektif di tengah perbedaan latar belakang budaya global disebut sebagai",
+      "answer": "Cultural Intelligence (Kecerdasan Budaya / CQ)"
+    }
+  ],
+  [
+    {
+      "question": "Berdasarkan alur sejarah kelahirannya, pada tanggal berapakah rumusan Pancasila dalam Piagam Jakarta disepakati oleh Panitia 9?",
+      "answer": "22 Juni 1945"
+    },
+    {
+      "question": "Menurut translasi nilai-nilai Pancasila, tindakan nyata apa yang mencerminkan nilai \"Kemanusiaan\" bagi seorang Aparatur Sipil Negara (ASN)?",
+      "answer": "Menciptakan pelayanan publik yang empatik dan humanis"
+    },
+    {
+      "question": "Di era digital, bangsa Indonesia menghadapi berbagai tantangan baru terhadap persatuan. Tantangan yang secara spesifik merujuk pada \"perpecahan akibat algoritma dan fanatisme\" disebut dengan",
+      "answer": "Polarisasi Sosial"
+    },
+    {
+      "question": "Undang-Undang berapakah yang mengatur tentang Bendera, Bahasa, Lambang Negara, serta Lagu Kebangsaan?",
+      "answer": "UU Nomor 24 Tahun 2009"
+    },
+    {
+      "question": "Dalam skema Pancasila sebagai kompas menuju \"Indonesia Emas 2045\", terdapat tiga tahapan utama yang harus dilalui oleh ASN dan masyarakat. Manakah dari pilihan berikut yang bukan merupakan bagian dari tahapan kompas tersebut berdasarkan dokumen di atas?",
+      "answer": "Pembangunan Infrastruktur"
+    }
+  ],
+  [
+    {
+      "question": "Di era transformasi digital, pemerintah mulai menerapkan sistem pelayanan berbasis AI untuk meningkatkan efisiensi birokrasi. Namun, muncul keluhan masyarakat karena sistem dianggap tidak adil terhadap kelompok tertentu akibat bias algoritma. Jika Anda adalah ASN yang terlibat dalam pengelolaan sistem tersebut, langkah yang paling mencerminkan prinsip Digital Dignity adalah",
+      "answer": "Melakukan evaluasi algoritma secara transparan dan memastikan perlindungan hak masyarakat"
+    },
+    {
+      "question": "Seorang ASN menyebarkan informasi yang belum terverifikasi di grup media sosial instansi karena berasal dari hasil pencarian AI yang dianggap terpercaya. Informasi tersebut kemudian menimbulkan kebingungan di masyarakat. Tindakan yang paling tepat untuk mencegah kejadian serupa adalah",
+      "answer": "Memastikan setiap informasi digital diverifikasi sebelum disebarluaskan"
+    },
+    {
+      "question": "Transformasi digital di sebuah instansi berjalan sangat cepat dengan penggunaan berbagai aplikasi berbasis AI. Namun, masih ditemukan kebocoran data masyarakat akibat rendahnya kesadaran ASN terhadap etika pengelolaan informasi digital. Analisis yang paling tepat terhadap kondisi tersebut adalah",
+      "answer": "ASN masih memerlukan penguatan literasi etika dan tanggung jawab dalam pengelolaan data digital"
+    },
+    {
+      "question": "Seorang ASN menggunakan AI untuk membuat balasan otomatis terhadap pengaduan masyarakat. Meskipun respons menjadi lebih cepat, banyak masyarakat merasa jawaban yang diberikan tidak empatik dan terkesan mengabaikan kondisi mereka. Pelajaran penting yang dapat diambil dari kondisi tersebut adalah",
+      "answer": "Teknologi harus tetap memperhatikan nilai kemanusiaan dalam pelayanan publik"
+    },
+    {
+      "question": "Kemudahan penggunaan AI membuat sebagian ASN mulai terbiasa menghasilkan laporan, pidato, dan rekomendasi kebijakan tanpa proses analisis pribadi yang mendalam. Risiko utama dari kondisi tersebut terhadap Digital Dignity ASN adalah",
+      "answer": "ASN kehilangan kejujuran intelektual dan orisinalitas pemikiran"
+    }
+  ],
+  [
+    {
+      "question": "Kebijakan pendidikan nasional yang visioner, adaptif, dan responsif dianggap sangat strategis bagi masa depan bangsa. Berdasarkan sumber materi, apa esensi utama yang ingin dicapai melalui kebijakan tersebut dalam pembangunan sumber daya manusia?",
+      "answer": "Menjamin ilmu pengetahuan tidak hanya ditransfer, tetapi juga dihidupkan dan dikembangkan sebagai kekuatan transformasi peradaban"
+    },
+    {
+      "question": "Keberhasilan kebijakan pendidikan nasional tidak akan optimal tanpa dukungan implementasi yang efektif di daerah. Bagaimana pemerintah daerah seharusnya menerjemahkan kebijakan tersebut agar relevan dengan kebutuhan masyarakat setempat?",
+      "answer": "Menerjemahkan kebijakan menjadi program dan praktik pembelajaran yang inovatif, kontekstual, dan sesuai kebutuhan lokal"
+    },
+    {
+      "question": "Keberlanjutan pendidikan bermutu sangat ditentukan oleh kekuatan ekosistem yang melibatkan berbagai pihak. Apa peran strategis Dewan Pendidikan dan masyarakat dalam ekosistem tersebut menurut materi webinar?",
+      "answer": "Mengawal mutu dan memperkuat akuntabilitas dalam penyelenggaraan pendidikan secara berkelanjutan"
+    },
+    {
+      "question": "Melalui Webinar ASN Belajar Seri 16, ASN didorong untuk berperan aktif sebagai agen perubahan. Manakah tindakan berikut yang paling mencerminkan peran strategis tersebut dalam mewujudkan pendidikan berkualitas?",
+      "answer": "Membangun sinergi dan kolaborasi aktif guna mengintegrasikan kebijakan nasional dengan praktik nyata di lapangan"
+    },
+    {
+      "question": "Peringatan Hari Pendidikan Nasional (Hardiknas) dimaknai sebagai momentum reflektif untuk meneguhkan komitmen pendidikan. Mengapa pendidikan yang bermutu disebut sebagai \"kekuatan transformasi\" bagi peradaban Indonesia?",
+      "answer": "Karena pendidikan mampu menyalakan ilmu pengetahuan sebagai landasan utama untuk membangun peradaban yang maju dan berdaya saing"
+    }
+  ],
+  [
+    {
+      "question": "Menurut Undang-Undang Nomor 17 Tahun 2003, siapakah yang diserahkan kekuasaan oleh Presiden untuk mengelola keuangan daerah selaku kepala pemerintahan daerah?",
+      "answer": "Gubernur/Bupati/Walikota"
+    },
+    {
+      "question": "Penggunaan Belanja Tidak Terduga (BTT) dapat dilakukan untuk mendanai keadaan darurat. Berikut ini yang bukan merupakan kriteria keadaan darurat berdasarkan aturan pengelolaan keuangan daerah adalah",
+      "answer": "Pembiayaan kegiatan seremonial, kajian, dan studi banding instansi"
+    },
+    {
+      "question": "Berdasarkan aturan pengelolaan keuangan daerah, berapa kali batas maksimal dilakukannya Perubahan Anggaran Pendapatan dan Belanja Daerah (APBD) dalam 1 (satu) tahun anggaran, kecuali jika terjadi keadaan luar biasa?",
+      "answer": "1 (satu) kali"
+    },
+    {
+      "question": "Berdasarkan PMK 220/PMK.08/2022, apakah yang dimaksud dengan creative financing (pembiayaan kreatif) dalam konteks pembangunan daerah?",
+      "answer": "Skema pembiayaan yang bersumber dari dana swasta maupun non-pemerintah yang dapat dikombinasikan dengan dana APBN/D maupun Barang Milik Negara/Daerah"
+    },
+    {
+      "question": "Terdapat beberapa prasyarat utama agar sebuah daerah dapat mengimplementasikan creative financing dengan baik. Salah satu indikator kesiapan proyek (Project Readiness) yang wajib dipenuhi oleh pemerintah daerah adalah",
+      "answer": "Lahan proyek telah tersedia dengan status clear and clean (bebas sengketa)"
+    }
+  ],
+  [
+    {
+      "question": "Berdasarkan UU No. 12 Tahun 2010 Pasal 5, pendidikan kepramukaan dilaksanakan berdasarkan pada dua hal utama untuk membentuk kepribadian dan kecakapan hidup, yaitu",
+      "answer": "Nilai dan kecakapan"
+    },
+    {
+      "question": "Lord Baden Powell dalam \"Aids to Scout Mastership\" menyatakan bahwa kepramukaan adalah sekolah kehidupan, di mana tujuan akhirnya adalah",
+      "answer": "Karakter"
+    },
+    {
+      "question": "Visi Gerakan Pramuka periode 2023-2028 menekankan pada pengembangan SDM yang unggul dan memiliki karakteristik khusus, yaitu",
+      "answer": "Berkarakter Pancasila"
+    },
+    {
+      "question": "Makna \"Pramuka Untuk Negeri\" bagi seorang ASN bukan sekadar mengenakan seragam, melainkan semangat untuk menjadi kekuatan generasi muda yang memiliki tiga pilar, yaitu",
+      "answer": "Melayani, Memimpin, Mengabdi"
+    },
+    {
+      "question": "Menurut pesan penutup dalam materi \"PRAMUKA UNTUK NEGERI\", ASN yang hebat bukan hanya yang mampu menyelesaikan pekerjaan, melainkan yang mampu",
+      "answer": "Menghadirkan manfaat bagi masyarakat"
+    }
+  ],
+  [
+    {
+      "question": "Salah satu tantangan utama pembangunan global yang dipaparkan dalam materi adalah",
+      "answer": "Disrupsi teknologi yang berpotensi menggantikan sekitar 40% pekerjaan saat ini"
+    },
+    {
+      "question": "Menurut RPJMN 2025–2029, penerapan prinsip meritokrasi dan reformasi manajemen ASN diukur menggunakan indikator",
+      "answer": "Indeks Sistem Merit ASN"
+    },
+    {
+      "question": "Berikut yang bukan merupakan arah kebijakan manajemen ASN untuk mendukung pencapaian prioritas pembangunan adalah",
+      "answer": "Pengurangan pelayanan publik berbasis digital"
+    },
+    {
+      "question": "Dalam materi, salah satu peran ASN sebagai penggerak eksekusi prioritas nasional dan daerah adalah",
+      "answer": "Menerjemahkan prioritas pembangunan ke dalam program, layanan, dan target kinerja"
+    },
+    {
+      "question": "Dalam penutup materi, salah satu agenda tindak lanjut manajemen ASN yang harus dilakukan adalah",
+      "answer": "Memahami arah pembangunan berdasarkan RPJPN/D dan RPJMN/D"
+    }
+  ],
+  [
+    {
+      "question": "Tema utama Webinar ASN Belajar Seri 26 Tahun 2026 adalah",
+      "answer": "Melayani dengan Nurani, Mengabdi Sepenuh Hati: ASN Penggerak Birokrasi, Pengungkit Kemajuan Negeri"
+    },
+    {
+      "question": "Nilai utama yang ingin ditanamkan melalui tema webinar tersebut adalah",
+      "answer": "Pelayanan publik yang profesional, berintegritas, dan berlandaskan kepedulian kepada masyarakat"
+    },
+    {
+      "question": "Sebagai ASN Penggerak Birokrasi, sikap yang paling mencerminkan semangat \"Melayani dengan Nurani\" adalah",
+      "answer": "Memberikan pelayanan secara adil, empatik, responsif, dan berorientasi pada kepuasan masyarakat"
+    },
+    {
+      "question": "Berdasarkan tema webinar, peran ASN sebagai \"Pengungkit Kemajuan Negeri\" diwujudkan melalui",
+      "answer": "Melakukan inovasi, berkolaborasi, menjaga integritas, dan memberikan pelayanan yang berkualitas untuk meningkatkan kepercayaan masyarakat"
+    },
+    {
+      "question": "Tema \"Melayani dengan Nurani, Mengabdi Sepenuh Hati: ASN Penggerak Birokrasi, Pengungkit Kemajuan Negeri\" mengandung makna bahwa seorang ASN harus",
+      "answer": "Memberikan pelayanan yang tulus, profesional, berintegritas, serta menjadikan kepentingan masyarakat sebagai prioritas dalam setiap pelaksanaan tugas"
+    }
+  ],
+  [
+    {
+      "question": "Dalam sebuah unit kerja, pegawai senior menganggap pegawai Gen Z terlalu terburu-buru dalam mengusulkan perubahan digital. Sebaliknya, pegawai Gen Z menilai pegawai senior terlalu lambat beradaptasi. Strategi yang paling tepat untuk menyelesaikan kondisi tersebut adalah",
+      "answer": "Menerapkan reverse mentoring, dengan pertukaran pengetahuan dan pengalaman secara dua arah"
+    },
+    {
+      "question": "Seorang pimpinan menemukan bahwa konflik antar-generasi di unit kerjanya telah menyebabkan miskomunikasi, menurunkan motivasi pegawai, dan menghambat pencapaian target kinerja. Tindakan yang paling mencerminkan penerapan nilai Harmonis dan Kolaboratif adalah",
+      "answer": "Mendorong dialog terbuka dan kerja sama dengan memanfaatkan kekuatan masing-masing generasi"
+    },
+    {
+      "question": "Dalam suatu proyek digitalisasi layanan, pegawai Gen Z memiliki kemampuan teknologi yang baik, sedangkan pegawai senior memiliki pemahaman mendalam terhadap regulasi dan proses birokrasi. Agar proyek berhasil, pembagian peran yang paling strategis adalah",
+      "answer": "Gen Z mengembangkan inovasi digital dengan mempertimbangkan wisdom dan pemahaman regulasi dari pegawai senior"
+    },
+    {
+      "question": "Seorang pegawai Gen Z memiliki ide inovatif untuk mempercepat proses kerja, tetapi ragu menyampaikannya karena khawatir dianggap tidak menghormati pegawai senior. Sebagai pimpinan, langkah yang paling tepat adalah",
+      "answer": "Mendorong pegawai menyampaikan ide secara profesional dan membangun ruang dialog yang aman"
+    },
+    {
+      "question": "Sebuah instansi telah menyelenggarakan pelatihan lintas generasi, tetapi konflik komunikasi dan silo mentality masih terjadi. Berdasarkan tujuan Webinar ASN Belajar Seri 25, langkah paling berkelanjutan adalah",
+      "answer": "Membuat program transfer pengetahuan dua arah secara berkesinambungan melalui reverse mentoring"
+    }
+  ],
+  [
+    {
+      "question": "Apa yang menjadi perubahan ekspektasi generasi milenial dan Gen Z terhadap status ASN di era saat ini?",
+      "answer": "ASN mengharapkan pertumbuhan karier, makna kerja, dan kejelasan jalur karier, bukan sekadar stabilitas kerja"
+    },
+    {
+      "question": "Berdasarkan Job Demands–Resources Model, kondisi apa yang dapat memicu kelelahan emosional pada ASN?",
+      "answer": "Peningkatan tuntutan kerja tanpa diimbangi sumber daya psikologis, seperti otonomi, dukungan kepemimpinan, dan rasa memiliki"
+    },
+    {
+      "question": "Salah satu tujuan utama manajemen talenta ASN adalah memastikan ketersediaan ASN yang tepat untuk menduduki jabatan yang tepat pada waktu yang tepat. Upaya tersebut dilakukan melalui",
+      "answer": "Pemetaan talenta berdasarkan kinerja dan potensi untuk mendukung pengembangan karier serta rencana suksesi"
+    },
+    {
+      "question": "Berdasarkan materi manajemen talenta ASN, apa tujuan utama pembentukan Kelompok Rencana Suksesi?",
+      "answer": "Menjamin kesinambungan kepemimpinan dan kompetensi melalui penyediaan kandidat yang siap menduduki jabatan target berdasarkan kinerja dan potensi"
+    },
+    {
+      "question": "Dalam strategi retensi talenta ASN, terdapat tiga pilar utama yang menjadi kerangka strategis. Manakah yang paling tepat menggambarkan ketiga pilar tersebut?",
+      "answer": "Bertumbuh (Growth), Berkembang (Development), dan Berkontribusi (Contribution)"
+    }
+  ],
+  [
+    {
+      "question": "Berdasarkan sejarah perkembangan Kecerdasan Buatan (AI), Alan Turing mengajukan sebuah pertanyaan fundamental \"Can machines think?\" pada tahun 1950. Apa gagasan utama yang diperkenalkannya dari pertanyaan tersebut?",
+      "answer": "Menguji apakah perilaku dan kemampuan komunikasi sebuah mesin dapat menyerupai kecerdasan manusia melalui sebuah tes"
+    },
+    {
+      "question": "Pemaparan menyoroti berbagai tren global dan skenario masa depan terkait perkembangan AI. Dalam proyeksi skenario pesimis, risiko utama apa yang dianggap sebagai ancaman serius bagi ketahanan nasional suatu negara?",
+      "answer": "Peningkatan kesenjangan digital, maraknya disinformasi publik, serta hilangnya pekerjaan konvensional (pengangguran)"
+    },
+    {
+      "question": "Untuk mencegah Indonesia hanya menjadi konsumen teknologi, digagaslah konsep \"AI Nusantara\" yang bertumpu pada 5 pilar utama. Salah satu pilar tersebut adalah \"Bangun Model AI Indonesia\". Apa fokus spesifik dari pilar ini?",
+      "answer": "Mengembangkan model kecerdasan buatan yang mampu memahami bahasa Indonesia, bahasa daerah, budaya, dan nilai-nilai kebangsaan"
+    },
+    {
+      "question": "Menghadapi era disrupsi teknologi dan persaingan geopolitik yang ketat, peran pimpinan dan kolaborasi nasional sangatlah krusial. Langkah fondasi apa yang paling ditekankan untuk merespons tantangan tersebut?",
+      "answer": "Meningkatkan kualitas Sumber Daya Manusia (SDM), literasi digital, serta mendorong riset dan inovasi yang berorientasi pada kepentingan nasional"
+    },
+    {
+      "question": "Dalam 5 Pilar Pengembangan AI Nusantara, pilar kelima adalah \"Tegakkan Kedaulatan dan Tata Kelola AI\". Langkah konkret apa yang ditekankan pada pilar ini?",
+      "answer": "Membangun dan merumuskan regulasi, pedoman etika, serta sistem keamanan siber (cybersecurity) mandiri"
+    }
+  ],
+  [
+    {
+      "question": "Salah satu bentuk perilaku Asal Bos Senang (ABS) adalah Filtering Information. Apa yang dimaksud dengan perilaku tersebut?",
+      "answer": "Hanya menyampaikan informasi yang diperkirakan disukai pimpinan"
+    },
+    {
+      "question": "Menurut materi, pola yang tepat ketika menyampaikan kritik atau masukan kepada pimpinan adalah",
+      "answer": "Fakta → Risiko → Alternatif → Rekomendasi"
+    },
+    {
+      "question": "Menurut materi, loyalitas aparatur yang ideal seharusnya lebih diarahkan kepada",
+      "answer": "Kepentingan dan mandat publik"
+    },
+    {
+      "question": "Manakah yang paling tepat menggambarkan konsep “Berani Suara” dalam materi?",
+      "answer": "Menyampaikan fakta, analisis, risiko, dan alternatif secara profesional"
+    },
+    {
+      "question": "Sebagai aparatur sipil negara, sikap yang paling tepat ketika menemukan permasalahan dalam pelaksanaan tugas adalah",
+      "answer": "Menyampaikan masalah berdasarkan fakta serta memberikan alternatif solusi"
+    }
+  ],
+  [
+    {
+      "question": "Dalam menilai apakah suatu candaan di tempat kerja masih dalam batas yang sehat atau sudah berpotensi melukai, terdapat lima hal yang perlu diperhatikan secara bersama-sama, yaitu",
+      "answer": "Niat, dampak, kuasa, pola, dan konteks"
+    },
+    {
+      "question": "Manakah yang merupakan ciri candaan yang sehat di lingkungan kerja ASN?",
+      "answer": "Kedua pihak sama-sama tertawa dan candaan tidak terus-menerus menyasar orang yang sama"
+    },
+    {
+      "question": "Seorang pimpinan mengatakan kepada stafnya, “Kalau kamu yang mengerjakan, saya tidak terlalu berharap hasilnya bagus,” kemudian ketika staf tersebut merasa tidak nyaman pimpinan mengatakan, “Saya kan bercanda.” Mengapa situasi tersebut perlu mendapat perhatian khusus?",
+      "answer": "Karena terdapat ketimpangan kekuasaan yang dapat membuat penerima sulit menolak atau membalas"
+    },
+    {
+      "question": "Apabila seorang pegawai menerima candaan yang membuatnya merasa tidak nyaman, langkah yang tepat adalah",
+      "answer": "Mengenali perasaan, menetapkan batas, menegaskan ketidaknyamanan, mencari dukungan, dan mendokumentasikan bila diperlukan"
+    },
+    {
+      "question": "Salah satu norma penting untuk menciptakan ruang kerja ASN yang aman adalah",
+      "answer": "Tertawa bersama, bukan menertawakan seseorang serta menghargai ketika seseorang mengatakan “sudah, sudah”"
+    }
+  ],
+  [
+    {
+      "question": "Apa tujuan utama penerapan quick wins dalam peningkatan kinerja ASN?",
+      "answer": "Menghasilkan perbaikan sederhana yang memberikan dampak nyata"
+    },
+    {
+      "question": "Seorang ASN menemukan proses pelayanan di unit kerjanya membutuhkan waktu lama karena adanya tahapan yang berulang. Tindakan yang paling mencerminkan konsep quick wins adalah",
+      "answer": "Mengidentifikasi tahapan yang tidak efektif dan melakukan penyederhanaan"
+    },
+    {
+      "question": "Apa indikator utama bahwa suatu perubahan kecil dapat dikategorikan sebagai quick wins?",
+      "answer": "Menghasilkan perubahan yang cepat dan memberikan manfaat nyata"
+    },
+    {
+      "question": "Dalam menerapkan quick wins, langkah yang paling tepat dilakukan ASN terlebih dahulu adalah",
+      "answer": "Mengidentifikasi permasalahan dan peluang perbaikan"
+    },
+    {
+      "question": "Sebuah unit kerja berhasil mempercepat proses pelayanan melalui perubahan sederhana. Agar perubahan tersebut tidak berhenti sebagai solusi sementara, langkah yang paling tepat adalah",
+      "answer": "Menjadikan perubahan sebagai bagian dari budaya perbaikan berkelanjutan"
+    }
+  ],
+  [
+    {
+      "question": "Dalam materi Spirit of Maulid, keteladanan Rasulullah SAW dalam pelayanan publik antara lain ditunjukkan melalui sikap",
+      "answer": "Memberikan teladan, mendengarkan masyarakat, mempermudah urusan, dan membantu dengan tulus"
+    },
+    {
+      "question": "Seorang ASN menerima pengaduan masyarakat. Ia segera merespons, mencari solusi yang sesuai ketentuan, berkomunikasi dengan santun, dan memastikan masalah selesai serta dapat dipertanggungjawabkan. Perilaku tersebut paling tepat menggambarkan pelayanan prima ala Rasulullah SAW yang bersifat",
+      "answer": "Cepat, tepat, ramah, tuntas, dan akuntabel"
+    },
+    {
+      "question": "Menurut materi, perubahan mindset ASN dari pola lama menuju pola baru ditunjukkan oleh pilihan",
+      "answer": "Dari lambat merespons menjadi cepat, tanggap, dan responsif terhadap kebutuhan publik"
+    },
+    {
+      "question": "Dalam materi Transformasi Budaya Kerja Menuju Organisasi yang Unggul, salah satu arah kebijakan yang ditekankan adalah “Good Culture or Die”. Makna yang paling sesuai dengan materi adalah",
+      "answer": "Budaya kerja unggul perlu dibangun melalui champion culture, best habit, self value, dan organizational value"
+    },
+    {
+      "question": "Materi Spirit of Maulid mengaitkan keteladanan Rasulullah SAW dengan nilai ASN BerAKHLAK. Pasangan yang paling tepat adalah",
+      "answer": "Berorientasi Pelayanan — Rahmatan lil 'Alamin"
+    }
+  ],
+  [
+    {
+      "question": "Seorang ASN mendapat tekanan dari pihak tertentu untuk mempercepat proses perizinan dengan mengabaikan prosedur yang berlaku. Pihak tersebut menjanjikan imbalan pribadi apabila permintaannya dipenuhi. Berdasarkan prinsip integritas, tindakan yang paling tepat adalah",
+      "answer": "Menolak imbalan, tetap mengikuti prosedur, dan melaporkan indikasi penyalahgunaan kewenangan sesuai ketentuan"
+    },
+    {
+      "question": "Seorang ASN melayani warga yang kesulitan memahami persyaratan administrasi. Meskipun antrean sedang panjang, ASN tersebut menjelaskan persyaratan dengan sabar, menggunakan bahasa yang mudah dipahami, dan membantu warga menemukan solusi sesuai ketentuan. Perilaku tersebut paling mencerminkan",
+      "answer": "Tawadhu dan empati yang diwujudkan melalui pelayanan publik yang humanis"
+    },
+    {
+      "question": "Sebuah perangkat daerah berhasil merealisasikan seluruh anggaran program tahunan. Namun, masyarakat masih mengeluhkan akses pelayanan yang sulit dan lambat. Berdasarkan prinsip tata kelola pemerintahan berjiwa santri, langkah perbaikan yang paling tepat adalah",
+      "answer": "Mengevaluasi hambatan pelayanan dan memperbaiki program berdasarkan manfaat nyata yang dirasakan masyarakat"
+    },
+    {
+      "question": "Dalam pelaksanaan tugas lapangan, seorang ASN menghadapi keluhan masyarakat mengenai pelayanan yang belum optimal. Keluhan tersebut muncul berulang kali, sementara penyelesaian masalah membutuhkan koordinasi lintas unit. Sikap yang paling sesuai dengan prinsip khidmah adalah",
+      "answer": "Mengidentifikasi kebutuhan warga, berkoordinasi dengan pihak terkait, dan mengupayakan penyelesaian secara proaktif sesuai kewenangan"
+    },
+    {
+      "question": "Pemerintah daerah menjalankan program digitalisasi pelayanan publik. Program tersebut telah menghasilkan aplikasi baru dan laporan pelaksanaan yang lengkap, tetapi warga di wilayah terpencil masih mengalami kesulitan mengakses layanan. Evaluasi yang paling tepat untuk menentukan keberhasilan program adalah",
+      "answer": "Mengukur peningkatan akses, kemudahan penggunaan, dan manfaat layanan yang dirasakan masyarakat, termasuk warga di wilayah terpencil"
+    }
+  ],
+  [
+    {
+      "question": "Konsep “Gerbang Baru Nusantara” menempatkan Jawa Timur sebagai pusat keunggulan nasional melalui tiga pilar utama, yaitu",
+      "answer": "Gerbang Talenta, Gerbang Produksi dan Perdagangan, serta Gerbang Konektivitas"
+    },
+    {
+      "question": "Dalam menghadapi ekspektasi masyarakat yang terus berkembang, perubahan paradigma kerja ASN yang paling tepat adalah",
+      "answer": "Bekerja kolaboratif, berorientasi hasil, proaktif, dan adaptif terhadap perubahan"
+    },
+    {
+      "question": "Makna transformasi dari ASN individu menuju ASN kolektif dalam pembangunan Jawa Timur adalah",
+      "answer": "Membangun sinergi lintas perangkat daerah untuk mencapai tujuan pembangunan bersama"
+    },
+    {
+      "question": "Dalam pengembangan kompetensi ASN digital, terdapat empat pilar utama yang harus dikuasai, yaitu",
+      "answer": "Digital Skill, Digital Culture, Digital Ethics, dan Digital Safety"
+    },
+    {
+      "question": "Salah satu strategi pengelolaan SDM ASN unggul di Jawa Timur adalah penerapan manajemen talenta. Tujuan utama strategi tersebut adalah",
+      "answer": "Mengidentifikasi potensi, mengembangkan kompetensi, dan menyiapkan suksesi jabatan berdasarkan talenta ASN"
+    }
+  ],
+  [
+    {
+      "question": "Apa yang dimaksud dengan Visual Authority dalam konteks materi webinar?",
+      "answer": "Kemampuan membangun kesan profesional melalui penampilan visual yang selaras"
+    },
+    {
+      "question": "Dalam beberapa detik pertama orang dapat menangkap persepsi mengenai seseorang, antara lain terkait dengan hal berikut, KECUALI",
+      "answer": "Jumlah penghasilan"
+    },
+    {
+      "question": "Salah satu tujuan Colour Analysis adalah",
+      "answer": "Membuat wajah terlihat lebih segar, sehat, dan harmonis"
+    },
+    {
+      "question": "Salah satu aspek yang digunakan untuk menentukan undertone adalah",
+      "answer": "Warna nadi dan warna telapak tangan"
+    },
+    {
+      "question": "Apa manfaat penerapan warna yang harmonis dalam penampilan seseorang?",
+      "answer": "Agar penampilan terlihat lebih selaras dari kepala hingga kaki"
+    }
+  ],
+  [
+    {
+      "question": "Perkembangan teknologi digital dan arus informasi yang semakin cepat dapat menghadirkan berbagai bentuk ancaman nonmiliter. Dalam konteks pengabdian ASN, tindakan yang paling mencerminkan semangat bela negara adalah",
+      "answer": "Menangkal disinformasi, menjaga ruang digital yang sehat, serta tetap menjalankan tugas sesuai tanggung jawab"
+    },
+    {
+      "question": "Seorang ASN menemukan informasi yang belum terverifikasi mengenai kebijakan pemerintah yang berpotensi menimbulkan keresahan di masyarakat. Berdasarkan nilai Pancasila dan semangat bela negara, tindakan yang paling tepat adalah",
+      "answer": "Memastikan kebenaran informasi dan menghindari penyebaran informasi yang berpotensi menjadi disinformasi"
+    },
+    {
+      "question": "Bela negara dalam konteks ASN tidak hanya dipahami sebagai tindakan pertahanan secara fisik. Implementasi yang paling sesuai dengan konteks tersebut adalah",
+      "answer": "Menunjukkan sikap profesional, menaati hukum, menjunjung integritas, menjaga persatuan, dan berkontribusi sesuai peran"
+    },
+    {
+      "question": "Nilai Pancasila perlu tetap relevan dalam pelaksanaan tugas ASN di tengah perubahan zaman. Manakah situasi yang paling menunjukkan penerapan nilai tersebut?",
+      "answer": "ASN mampu beradaptasi terhadap perubahan dengan tetap menjaga integritas, persatuan, kepentingan masyarakat, dan ketentuan peraturan perundang-undangan"
+    },
+    {
+      "question": "Seorang ASN menghadapi situasi ketika kepentingan pribadi atau kelompok berpotensi memengaruhi pelaksanaan tugas pelayanan publik. Jika dikaitkan dengan tujuan Webinar ASN Belajar Seri 35, sikap yang paling mencerminkan semangat “One Nation, One Value, One Purpose” adalah",
+      "answer": "Menjalankan tugas secara profesional dan berintegritas dengan mengutamakan kepentingan masyarakat dan negara"
+    }
+  ],
+  [
+    {
+      "question": "Pendidikan tidak hanya bertujuan meningkatkan pengetahuan, tetapi juga membentuk kemampuan, kemauan, dan perilaku yang baik. Seorang pendidik menghadapi peserta didik yang memiliki pengetahuan cukup, tetapi sering mengabaikan tanggung jawab dan menunjukkan perilaku tidak jujur. Tindakan yang paling sesuai dengan hakikat pendidikan adalah",
+      "answer": "Mengarahkan peserta didik melalui pembiasaan, keteladanan, dan pembinaan moral agar terjadi perubahan perilaku"
+    },
+    {
+      "question": "Seorang guru ingin meningkatkan kedisiplinan peserta didik. Namun, guru tersebut sering datang terlambat dan tidak konsisten menjalankan aturan yang telah ditetapkan. Berdasarkan prinsip bahwa anak belajar melalui proses meniru, dampak yang paling mungkin terjadi adalah",
+      "answer": "Peserta didik cenderung meniru ketidakkonsistenan guru sehingga pesan pendidikan kehilangan kekuatan keteladanan"
+    },
+    {
+      "question": "Seorang guru memiliki penguasaan ilmu yang sangat baik dan mampu menjelaskan konsep secara mendalam. Namun, ia sering merendahkan pendapat peserta didik dan tidak bersikap adil ketika memberikan penilaian. Berdasarkan konsep guru sebagai sosok yang digugu dan ditiru, kelemahan utama guru tersebut adalah",
+      "answer": "Belum mampu menyeimbangkan penguasaan ilmu dengan moralitas, karakter, dan integritas sebagai teladan"
+    },
+    {
+      "question": "Dalam proses pembelajaran, seorang guru menemukan bahwa peserta didik kurang aktif dan cenderung menunggu instruksi. Guru kemudian memberikan ruang diskusi, mendorong peserta didik menyampaikan gagasan, serta memberikan dukungan agar mereka berani mencoba. Tindakan tersebut paling mencerminkan prinsip",
+      "answer": "Tut Wuri Handayani, karena guru memberikan dukungan dan dorongan dari belakang agar peserta didik berkembang mandiri"
+    },
+    {
+      "question": "Sebuah sekolah mengalami penurunan kualitas karakter peserta didik. Perilaku tidak disiplin terjadi di sekolah, sementara pembiasaan positif di rumah belum berjalan konsisten. Masyarakat sekitar juga kurang memberikan lingkungan yang mendukung. Strategi yang paling tepat untuk mengatasi permasalahan tersebut adalah",
+      "answer": "Mengembangkan kerja sama antara sekolah, keluarga, dan masyarakat melalui pembiasaan, keteladanan, serta lingkungan yang mendukung"
+    }
+  ],
+  [
+    {
+      "question": "Apa tujuan utama penguatan tata kelola data dalam kerangka Satu Data Indonesia (SDI)?",
+      "answer": "Mewujudkan data yang akurat, mutakhir, terstandar, dan dapat dimanfaatkan untuk kebijakan berbasis data"
+    },
+    {
+      "question": "Apa yang dimaksud dengan interoperabilitas data dalam penyelenggaraan Satu Data Indonesia?",
+      "answer": "Kemampuan sistem antarinstansi untuk saling terhubung dan bertukar data secara terstandar"
+    },
+    {
+      "question": "Data Tunggal Sosial dan Ekonomi Nasional (DTSEN) merupakan hasil integrasi dari tiga sumber data utama, yaitu",
+      "answer": "DTKS, Regsosek, dan P3KE"
+    },
+    {
+      "question": "Bagaimana pemerintah daerah dapat memanfaatkan DTSEN untuk meningkatkan efektivitas program pembangunan?",
+      "answer": "Mengidentifikasi kelompok sasaran, menentukan prioritas wilayah, dan mengalokasikan anggaran secara tepat sasaran"
+    },
+    {
+      "question": "Dalam konsep From Data to Impact, bagaimana urutan proses yang tepat agar data menghasilkan dampak nyata bagi masyarakat?",
+      "answer": "Data → Insight → Policy → Program → Outcome"
+    }
+  ],
+  [
+    {
+      "question": "Berdasarkan paparan IKN Menuju 2028: Transformasi ASN dan Kota Masa Depan, terdapat empat karakter ASN yang perlu dikembangkan. Manakah pasangan karakter ASN dan aspek yang dicerminkannya secara tepat?",
+      "answer": "Kuat mencerminkan kompetensi, berani mencerminkan integritas, loyal pada profesi mencerminkan dedikasi, dan berjiwa seni mencerminkan kemampuan berimprovisasi dan berinovasi"
+    },
+    {
+      "question": "Dalam paparan dijelaskan tiga pilar utama yang harus diinternalisasi oleh ASN muda. Manakah pernyataan yang paling tepat menggambarkan penerapan pilar Eksekusi dalam pelaksanaan tugas ASN?",
+      "answer": "Menerjemahkan kebijakan menjadi tindakan nyata melalui penetapan prioritas, target terukur, koordinasi efektif, dan penyelesaian masalah publik"
+    },
+    {
+      "question": "Salah satu pesan utama paparan adalah bahwa transformasi birokrasi tidak harus menunggu program besar. Manakah tindakan yang paling sesuai dengan semangat tersebut dalam mendukung terwujudnya Indonesia Emas 2045?",
+      "answer": "Memulai perbaikan dari tugas sehari-hari dengan menjaga integritas, menyederhanakan proses kerja, dan memastikan manfaat nyata bagi masyarakat"
+    },
+    {
+      "question": "Dalam upaya mewujudkan birokrasi berdampak, keberhasilan inovasi pelayanan publik sebaiknya diukur berdasarkan",
+      "answer": "Manfaat nyata yang dirasakan masyarakat serta peningkatan kualitas pelayanan publik"
+    },
+    {
+      "question": "Bagaimana ASN dapat mengimplementasikan semangat Sumpah Pemuda dalam pelaksanaan tugas untuk mewujudkan birokrasi yang berdampak?",
+      "answer": "Memperkuat kolaborasi, mengedepankan kepentingan bersama, dan menghadirkan inovasi yang memberikan manfaat nyata bagi masyarakat"
+    }
+  ],
+  [
+    {
+      "question": "Dalam Gerakan 30 Hari: Satu ASN, Satu Perubahan Nyata, kegiatan yang dilakukan pada hari ke-22 sampai hari ke-30 adalah",
+      "answer": "Mengukur hasil dan melakukan evaluasi"
+    },
+    {
+      "question": "Dalam materi disebutkan bahwa inovasi birokrasi yang baik bukan sekadar penggunaan teknologi canggih, melainkan",
+      "answer": "Menghasilkan solusi yang memudahkan masyarakat serta meningkatkan kualitas pelayanan"
+    },
+    {
+      "question": "Berikut ini yang merupakan wujud kepahlawanan ASN masa kini adalah",
+      "answer": "Bekerja dengan integritas, disiplin, tanggung jawab, dan empati"
+    },
+    {
+      "question": "Nilai-nilai perjuangan para pahlawan yang harus diterapkan ASN dalam menjalankan tugas adalah",
+      "answer": "Keberanian, persatuan, pengorbanan, dan keteguhan"
+    },
+    {
+      "question": "Peringatan Hari Pahlawan tanggal 10 November menjadi momentum bagi ASN untuk",
+      "answer": "Memperkuat semangat pengabdian kepada bangsa dan negara"
+    }
+  ],
+  [
+    {
+      "question": "Apa yang dimaksud dengan Nine-Box Talent Matrix atau Kotak Sembilan dalam manajemen talenta ASN?",
+      "answer": "Instrumen pemetaan pegawai berdasarkan kinerja dan potensi"
+    },
+    {
+      "question": "Apa saja dua dimensi utama yang digunakan dalam pemetaan Nine-Box Talent Matrix?",
+      "answer": "Kinerja (performance) dan potensi (potential)"
+    },
+    {
+      "question": "Mengapa ASN perlu memahami konsep Kotak Sembilan dalam pengembangan karier?",
+      "answer": "Agar dapat memahami posisi talenta dan menyusun strategi pengembangan diri secara terarah"
+    },
+    {
+      "question": "Manakah langkah yang paling tepat untuk meningkatkan peluang menjadi talenta pilihan dalam organisasi?",
+      "answer": "Meningkatkan kinerja, mengembangkan kompetensi, menunjukkan potensi, dan membangun rekam jejak kerja yang baik"
+    },
+    {
+      "question": "Bagaimana peran manajemen talenta dalam mendukung pencapaian tujuan organisasi pemerintahan?",
+      "answer": "Mengelola pegawai berdasarkan kinerja dan potensi agar talenta yang tepat dapat ditempatkan sesuai kebutuhan organisasi"
+    }
+  ],
+  [
+    {
+      "question": "Seorang ASN menerima dokumen kedinasan yang memuat data pribadi masyarakat melalui aplikasi pesan instan. Untuk mempercepat koordinasi, ASN tersebut meneruskan dokumen ke grup percakapan yang beranggotakan pegawai dari berbagai instansi, termasuk pihak yang tidak berkaitan langsung dengan urusan tersebut. Berdasarkan prinsip keamanan informasi dan perlindungan privasi, tindakan yang paling tepat seharusnya dilakukan ASN tersebut adalah",
+      "answer": "Memastikan kewenangan dan kebutuhan akses penerima serta menggunakan saluran komunikasi yang sesuai dengan klasifikasi informasi"
+    },
+    {
+      "question": "Dalam rangka menjaga keamanan negara, aparat penegak hukum memerlukan informasi dari komunikasi digital seseorang yang diduga terlibat dalam tindak pidana. Namun, tindakan pengawasan tersebut berpotensi bersinggungan dengan hak privasi individu. Bagaimana seharusnya tindakan penyadapan tersebut dinilai berdasarkan perspektif hukum dan hak asasi manusia?",
+      "answer": "Penyadapan dapat dibenarkan apabila dilakukan berdasarkan kewenangan, ketentuan hukum, dan mekanisme yang berlaku dengan tetap memperhatikan perlindungan hak privasi"
+    },
+    {
+      "question": "Seorang ASN menggunakan jaringan Wi-Fi publik saat bekerja di luar kantor. Ia kemudian mengakses dokumen internal pemerintahan dan memasukkan informasi kedinasan melalui perangkat pribadinya. ASN tersebut beranggapan bahwa penggunaan kata sandi pada perangkat sudah cukup untuk menjamin keamanan informasi. Analisis yang paling tepat terhadap perilaku tersebut adalah",
+      "answer": "Tindakan tersebut berpotensi membuka celah kebocoran informasi sehingga ASN perlu memperhatikan keamanan jaringan, perangkat, dan saluran akses yang digunakan"
+    },
+    {
+      "question": "Sebuah instansi pemerintah mengembangkan aplikasi pelayanan publik yang mengumpulkan data pribadi masyarakat untuk mempercepat proses administrasi. Dalam evaluasi, ditemukan bahwa aplikasi tersebut meminta sejumlah informasi yang sebenarnya tidak diperlukan untuk memberikan layanan. Kebijakan yang paling tepat untuk diterapkan oleh instansi tersebut adalah",
+      "answer": "Membatasi pengumpulan data sesuai kebutuhan pelayanan, memperjelas tujuan penggunaannya, serta menerapkan pengamanan dan perlindungan data pribadi"
+    },
+    {
+      "question": "Sebuah instansi pemerintah mengalami insiden kebocoran data akibat kelalaian pegawai dalam menggunakan perangkat digital. Hasil evaluasi menunjukkan bahwa sebagian pegawai belum memahami pentingnya perlindungan privasi dan keamanan informasi. Sebagai bagian dari upaya perbaikan tata kelola pemerintahan digital, strategi yang paling komprehensif untuk diterapkan adalah",
+      "answer": "Mengintegrasikan peningkatan literasi digital, pelatihan keamanan informasi, penerapan kebijakan perlindungan data, serta evaluasi berkala terhadap kepatuhan pegawai"
+    }
+  ],
+  [
+    {
+      "question": "Salah satu karakteristik utama ASN Pembelajar adalah kemampuan untuk mengembangkan kapasitas diri secara berkelanjutan. Dalam konteks transformasi birokrasi, kapasitas pembelajar dimaknai sebagai",
+      "answer": "Kemampuan dan komitmen untuk belajar, beradaptasi terhadap perubahan, serta menerapkan pengetahuan guna meningkatkan kinerja dan mutu pelayanan publik"
+    },
+    {
+      "question": "Dalam transformasi budaya kerja birokrasi, diperlukan perubahan paradigma dari orientasi prosedural menuju orientasi hasil (outcome-based). Implementasi perubahan tersebut ditunjukkan melalui",
+      "answer": "Pengukuran keberhasilan berdasarkan dampak nyata pekerjaan, bukan sekadar kelengkapan dokumen atau rutinitas"
+    },
+    {
+      "question": "Berdasarkan Teori Kognitif Sosial Albert Bandura (1986), pembelajaran observasional (observational learning) dapat terjadi melalui proses mengamati perilaku orang lain. Dalam konteks organisasi pemerintahan, penerapan konsep tersebut dapat diwujudkan melalui",
+      "answer": "Pimpinan menjadi teladan perilaku kerja yang dapat diamati dan ditiru oleh staf dalam melaksanakan tugas"
+    },
+    {
+      "question": "Salah satu mekanisme untuk mengonversi kapasitas ASN Pembelajar menjadi kinerja nyata adalah melalui penerapan Corporate University (CorpU). Hal tersebut diwujudkan dengan cara",
+      "answer": "Mengintegrasikan pembelajaran dengan strategi unit kerja, manajemen talenta, dan target kinerja organisasi"
+    },
+    {
+      "question": "Keberhasilan konversi kapasitas ASN Pembelajar menjadi kinerja nyata tidak cukup diukur dari jumlah peserta atau tingkat kepuasan terhadap pelatihan. Indikator keberhasilan yang paling mencerminkan dampak pembelajaran adalah",
+      "answer": "Terjadinya perubahan perilaku kerja, peningkatan kinerja dan kualitas kebijakan, serta perbaikan pelayanan publik"
+    }
+  ]
+]
