@@ -160,7 +160,7 @@
     },
     {
       "question": "Pantai Selatan Jawa Timur dikaruniai sumber daya laut yang melimpah, berapa perkiraan panjang garis pantai tersebut?",
-      "answer": "± 1.005 kilometer"
+      "answer": "+- 1.005 kilometer"
     },
     {
       "question": "Koridor selatan Jawa Timur memiliki potensi besar untuk menjadi episentrum pertumbuhan melalui apa?",
@@ -878,5 +878,93 @@
       "question": "Program Ramadhan yang ditujukan kepada penyandang tuli adalah",
       "answer": "Pondok Ramadhan"
     }
-  ]
+  ],
+  [
+    {
+      "question": "Apa yang dimaksud dengan institutional branding pada pemerintah daerah?",
+      "answer": "Strategi membangun identitas dan reputasi lembaga pemerintah secara konsisten"
+    },
+    {
+      "question": "Tujuan utama institutional branding bagi pemerintah daerah adalah",
+      "answer": "Membangun kepercayaan dan legitimasi publik"
+    },
+    {
+      "question": "Berikut ini yang termasuk elemen penting dalam institutional branding adalah",
+      "answer": "Logo, slogan, nilai organisasi, dan konsistensi komunikasi"
+    },
+    {
+      "question": "Institutional branding yang efektif harus mencerminkan",
+      "answer": "Nilai, budaya organisasi, dan pelayanan publik yang nyata"
+    },
+    {
+      "question": "Salah satu tantangan dalam institutional branding pemerintah daerah adalah",
+      "answer": "Kurangnya koordinasi dan konsistensi antar perangkat daerah"
+    }
+  ],
+[
+  {
+    "question": "Terdapat tiga fungsi utama Aparatur Sipil Negara yang menjadi peran strategisnya. Berikut ini yang bukan merupakan fungsi dari ASN adalah...",
+    "answer": "Pembuat Kebijakan Publik"
+  },
+  {
+    "question": "Berdasarkan Global Risk Perception Survey Tahun 2024-2025, ancaman manakah yang menempati urutan pertama (01) dalam Top Isu Kerawanan Global?",
+    "answer": "Konflik bersenjata antar negara (State-Based Armed Conflict)"
+  },
+  {
+    "question": "Berdasarkan pedoman \"Catur Upaya Pancasila Mewujudkan Bela Negara\", nilai-nilai karakter esensial yang mencerminkan Sila ke-3 (Persatuan Indonesia) dalam tindakan nyata adalah...",
+    "answer": "Semangat kebangsaan, cinta tanah air, dan komunikatif"
+  },
+  {
+    "question": "Salah satu bentuk perwujudan jiwa Bela Negara dalam tindakan sehari-hari untuk Sila ke-5 (Keadilan sosial bagi seluruh rakyat Indonesia) tercermin pada karakter insan Pancasila yang menjiwai nilai...",
+    "answer": "Bekerja keras, kreatif, mandiri, dan membela rakyat kecil"
+  },
+  {
+    "question": "Salah satu harapan dari pembentukan Komponen Cadangan (Komcad) unsur ASN adalah terbentuknya karakter aparatur yang memiliki jiwa pengabdian dan loyalitas kepada negara. Hal ini diharapkan dapat memperkuat komitmen ASN untuk mewujudkan core value...",
+    "answer": "BerAKHLAK"
+  }
+],
+[
+  {
+    "question": "Mengapa peran perempuan dianggap penting dalam pembangunan nasional?",
+    "answer": "Karena perempuan merupakan sekitar 50% potensi bangsa yang belum optimal dimanfaatkan"
+  },
+  {
+    "question": "Apa masalah utama yang dihadapi dalam pemanfaatan potensi perempuan menurut materi?",
+    "answer": "Talenta perempuan belum dimaksimalkan dan sistem belum inklusif"
+  },
+  {
+    "question": "Berikut ini yang termasuk dalam 4 pilar transformasi perempuan adalah:",
+    "answer": "Berdaya, Profesional, Inovatif, Berdampak"
+  },
+  {
+    "question": "Apa tujuan utama dari penerapan pilar “Profesional” dalam transformasi perempuan?",
+    "answer": "Membentuk birokrasi yang kredibel melalui sistem merit, integritas, dan kompetensi"
+  },
+  {
+    "question": "Apa yang dimaksud dengan model integratif dalam pemberdayaan perempuan?",
+    "answer": "Rangkaian berkelanjutan dari pemberdayaan hingga dampak sebagai satu ekosistem"
+  }
+],
+[
+  {
+    "question": "Apa tantangan besar yang masih dihadapi dalam transformasi digital pelayanan publik di Indonesia?",
+    "answer": "Ketimpangan antar pilar digital (infrastruktur, literasi, pemberdayaan) yang belum seimbang"
+  },
+  {
+    "question": "Salah satu tren global dalam pelayanan publik menurut OECD (2024) adalah “Personalised & Proactive Services”. Apa makna utamanya?",
+    "answer": "Layanan disesuaikan dengan kebutuhan spesifik masyarakat dan bersifat antisipatif"
+  },
+  {
+    "question": "Salah satu risiko utama ketika pelayanan publik sepenuhnya bergantung pada teknologi adalah…",
+    "answer": "Kerentanan terhadap gangguan sistem dan keamanan data"
+  },
+  {
+    "question": "Dalam pelayanan publik digital, empati manusia tetap diperlukan terutama untuk…",
+    "answer": "Menangani kasus-kasus yang bersifat kompleks dan membutuhkan penilaian moral"
+  },
+  {
+    "question": "Peran ASN dalam ekosistem pelayanan publik digital yang ideal adalah…",
+    "answer": "Menjadi fasilitator, inovator, dan pengambil keputusan berbasis data"
+  }
+]
 ]
